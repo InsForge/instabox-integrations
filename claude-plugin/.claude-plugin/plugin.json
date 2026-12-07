@@ -1,0 +1,7 @@
+{
+  "name": "instabox",
+  "description": "Cloud Linux sandboxes for coding agents. Create isolated machines, run commands, read and write files, pause and resume with memory intact, and snapshot environments.",
+  "author": {
+    "name": "InsForge"
+  }
+}
