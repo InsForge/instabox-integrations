@@ -1,7 +1,0 @@
-node_modules
-dist
-*.tgz
-*.tsbuildinfo
-*.log
-.env
-.env.local

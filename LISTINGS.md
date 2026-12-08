@@ -36,14 +36,6 @@ See [`mcp-registry/README.md`](mcp-registry/README.md).
 
 ## Convex components directory (Sandboxes)
 
-After `@instabox/convex` is on npm, run the preflight at
-https://www.convex.dev/components/submit/check, then submit at https://www.convex.dev/components/submit.
-The other entries in the category (Daytona, E2B, Boat, Freestyle, boxd, Tenki, Orgo) were each submitted by
-their vendor.
-
-| Field | Value |
-|---|---|
-| npm package | `@instabox/convex` |
-| Repository | https://github.com/InsForge/instabox-integrations/tree/main/convex |
-| Category | Sandboxes |
-| Short description | Give every user, job or agent in your Convex app its own instabox sandbox: a cloud Linux machine that pauses when idle, with reactive state, retry-safe create, exec, background jobs, files, public ports and a live desktop link. |
+The component lives in [InsForge/instabox-convex](https://github.com/InsForge/instabox-convex); its
+[`docs/release.md`](https://github.com/InsForge/instabox-convex/blob/main/docs/release.md) has the
+submission steps and fields.
