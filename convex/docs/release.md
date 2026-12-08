@@ -1,4 +1,4 @@
-# Releasing `@insforge/instabox-convex`
+# Releasing `@instabox/convex`
 
 Publish from a maintainer's computer, never from an agent.
 
