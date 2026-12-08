@@ -1,0 +1,9 @@
+{
+  "instabox": {
+    "type": "http",
+    "url": "https://api.instabox.sh/mcp",
+    "headers": {
+      "X-API-Key": "${INSTABOX_API_KEY}"
+    }
+  }
+}
