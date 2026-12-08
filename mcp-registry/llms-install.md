@@ -30,15 +30,7 @@ Locate Cline's shared MCP settings file (`cline_mcp_settings.json`):
 
 ### Option A: Hosted Streamable HTTP (recommended)
 
-If the `instabox` CLI is installed (`npx instabox@latest`) and `INSTABOX_API_KEY` is exported, run:
-
-```bash
-instabox mcp init cline --hosted --inline-key
-```
-
-This writes the config with mode `0600` so it works identically in both Cline's IDE extensions and the standalone Cline CLI.
-
-To edit `cline_mcp_settings.json` directly, merge this entry into `mcpServers` without removing existing servers. **Set `"type": "streamableHttp"` explicitly** (omitting `type` causes Cline to default to legacy SSE, which returns HTTP 405):
+Merge this entry into `mcpServers` in `cline_mcp_settings.json` without removing existing servers. **Set `"type": "streamableHttp"` explicitly** (omitting `type` causes Cline to default to legacy SSE, which returns HTTP 405):
 
 - **Cline VS Code / IDE extension** (expands `${env:INSTABOX_API_KEY}` from the IDE's environment):
 
@@ -56,7 +48,7 @@ To edit `cline_mcp_settings.json` directly, merge this entry into `mcpServers` w
 }
 ```
 
-- **Standalone Cline CLI** (sends header values literally — write the key with file mode `0600` and keep it out of git):
+- **Standalone Cline CLI** (sends header values literally — write the key with file mode `0600` and keep it out of git, or run `cline mcp add instabox https://api.instabox.sh/mcp --transport http --header "X-API-Key: $INSTABOX_API_KEY" --yes`):
 
 ```json
 {
@@ -74,13 +66,7 @@ To edit `cline_mcp_settings.json` directly, merge this entry into `mcpServers` w
 
 ### Option B: Local stdio relay (uses your `instabox login` session)
 
-If the `instabox` CLI is installed and signed in (`instabox login`), run:
-
-```bash
-instabox mcp init cline
-```
-
-Or add this entry under `mcpServers`:
+If the `instabox` CLI is installed (`npx instabox@latest`) and signed in (`instabox login`), add this entry under `mcpServers`:
 
 ```json
 {

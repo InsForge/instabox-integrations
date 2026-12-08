@@ -13,7 +13,13 @@ export INSTABOX_API_KEY="ibk_..."
 
 ## Install
 
-Until listed in the Claude Code plugin directory, connect directly with the InstaBox CLI or Claude Code CLI:
+Until listed in the Claude Code plugin directory, connect directly with the Claude Code CLI:
+
+```bash
+claude mcp add --transport http instabox https://api.instabox.sh/mcp --header "X-API-Key: $INSTABOX_API_KEY"
+```
+
+Or install the InstaBox CLI (`npx instabox@latest`) and run:
 
 ```bash
 instabox mcp init claude --hosted

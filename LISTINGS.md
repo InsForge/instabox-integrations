@@ -34,7 +34,7 @@ the `.difypkg` under the author's directory. Fill in the PR template there.
 
 See [`mcp-registry/README.md`](mcp-registry/README.md). Publishing `io.github.InsForge/instabox`
 to `registry.modelcontextprotocol.io` via `mcp-publisher publish` is also ingested automatically by
-**PulseMCP** (`pulsemcp.com`, which has no manual submission form) and the GitHub MCP Registry.
+**PulseMCP** (`pulsemcp.com`) and the GitHub MCP Registry.
 
 ## Cline MCP Marketplace
 
