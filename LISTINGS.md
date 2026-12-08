@@ -33,3 +33,17 @@ the `.difypkg` under the author's directory. Fill in the PR template there.
 ## MCP Registry
 
 See [`mcp-registry/README.md`](mcp-registry/README.md).
+
+## Convex components directory (Sandboxes)
+
+After `@insforge/instabox-convex` is on npm, run the preflight at
+https://www.convex.dev/components/submit/check, then submit at https://www.convex.dev/components/submit.
+The other entries in the category (Daytona, E2B, Boat, Freestyle, boxd, Tenki, Orgo) were each submitted by
+their vendor.
+
+| Field | Value |
+|---|---|
+| npm package | `@insforge/instabox-convex` |
+| Repository | https://github.com/InsForge/instabox-integrations/tree/main/convex |
+| Category | Sandboxes |
+| Short description | Give every user, job or agent in your Convex app its own instabox sandbox: a cloud Linux machine that pauses when idle, with reactive state, retry-safe create, exec, background jobs, files, public ports and a live desktop link. |
